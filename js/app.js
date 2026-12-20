@@ -42,7 +42,7 @@ function updateCartBadge() {
 function renderHeader() {
   const root = document.getElementById("header");
   if (!root) return;
-  root.innerHTML = `
+ /* root.innerHTML = `
     <div class="topbar"><span>☎ ${BUSINESS.phone}　 ✉ ${BUSINESS.email}</span><span class="topbar-extra">Follow Us　|　</span></div>
     <header class="header">
       <a class="brand" href="index.html"><span class="brand-symbol">♛</span><span>Phummy<br><em>Couture</em></span></a>
@@ -51,7 +51,7 @@ function renderHeader() {
       <a href="shop.html">Shop</a>
       
       <a class="cart-icon" href="cart.html" aria-label="Shopping cart">♧ <span class="cart-count">0</span></a>
-    </header>`;
+    </header>`;*/
   document.getElementById("menu-toggle").addEventListener("click", () => document.getElementById("nav").classList.toggle("open"));
   updateCartBadge();
 }
