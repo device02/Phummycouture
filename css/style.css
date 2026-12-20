@@ -157,7 +157,11 @@ h2 { margin-bottom:0; color:var(--purple-dark); font:700 clamp(27px,3vw,38px) va
 }
 @media(max-width:650px) {
   .topbar { padding:7px 4%; font-size:9px; }
-  .topbar-extra { display:none; }
+  .topbar img{
+  max-width: 12px;
+  width: 100%;
+}
+  .topbar-extra p { display:none; }
   .header { height:66px; padding:8px 4%; }
   .brand { font-size:16px; }
   .brand-symbol { font-size:28px; }
