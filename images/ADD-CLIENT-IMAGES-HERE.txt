@@ -1,0 +1,1 @@
+Place client-approved image files here. Use the filenames referenced in js/products.js: lace.jpg, ankara.jpg, aso-oke.jpg, senator.jpg, adire.jpg, jewellery.jpg, watches.jpg.

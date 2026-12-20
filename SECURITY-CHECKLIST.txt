@@ -1,0 +1,25 @@
+CLIENT HANDOVER SECURITY CHECKLIST
+===================================
+
+Before publishing:
+[ ] Replace sample phone, email, address and WhatsApp number.
+[ ] Confirm WhatsApp number is the client's official business number.
+[ ] Replace demo products, prices and descriptions with approved information.
+[ ] Replace sample photos with images supplied or licensed by the client.
+[ ] Test that no personal data is requested unnecessarily.
+[ ] Test WhatsApp order text on desktop and mobile.
+[ ] Confirm delivery fees are not represented as fixed if they vary.
+[ ] Deploy with HTTPS.
+[ ] Keep domain/hosting ownership and recovery email with the client.
+[ ] Use a strong unique password and two-factor authentication for hosting/domain accounts.
+[ ] Do not share hosting credentials in source files or public repositories.
+[ ] Keep a backup of the final website files.
+[ ] Test all pages, links, buttons, cart controls and mobile navigation.
+
+KNOWN LIMITATIONS:
+- No database or server-side order storage.
+- No inventory deduction or live stock availability.
+- No payment gateway.
+- No customer accounts.
+- Cart contents are stored locally in the customer's browser and can be changed by the customer.
+- Contact form opens WhatsApp; it does not send email.
