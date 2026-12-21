@@ -2,12 +2,12 @@
 // Change these sample products to the client's real products and prices.
 // Use image files supplied/owned by the client in the images folder.
 const categories = [
-  { name: "Lace", image: "images/lace.jpg" },
-  { name: "Ankara", image: "images/ankara.jpg" },
-  { name: "Aso Oke", image: "images/aso-oke.jpg" },
-  { name: "Senator Wears", image: "images/senator.jpg" },
-  { name: "Adire Attires", image: "images/adire.jpg" },
-  { name: "Jewelleries", image: "images/jewellery.jpg" }
+  { name: "Lace", image: "items/Purple Lace Fabric.jpg" },
+  { name: "Ankara", image: "items/Blue Ankara Print.jpg" },
+  { name: "Aso Oke", image: "items/Gold Aso Oke.jpg"},
+  { name: "Senator Wears", image: "items/Classic Senator Outfit.jpg" },
+  { name: "Adire Attires", image: "items/Royal Blue Adire.jpg" },
+  { name: "Jewelleries", image: "items/Gold Statement Necklace.jpg" }
 ];
 
 const products = [
@@ -54,9 +54,9 @@ const products = [
   },
   { id: 7, 
     name: "Silver Classic Wristwatch", 
-    category: "Wristwatches", 
+    category: "Jewelleries", 
     price: 22000, 
-    image: "items/Silver Classic Wristwatch.jpg", 
+    image: "items/Silver classic wristwatch.jpg", 
     description: "A classic wristwatch with a clean, versatile look." 
   }
 ];

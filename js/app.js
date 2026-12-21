@@ -22,7 +22,7 @@ const BUSINESS = {
 // inside the visitor's browser localStorage.
 //
 // The cart remains saved even after the browser is closed.
-const CART_KEY = "phummycouturecart";
+const CARTKEY = "phummycouturecart";
 
 
 
@@ -55,7 +55,7 @@ function readCart() {
     // If there is no saved cart, use an empty array [].
 
     const saved = JSON.parse(
-      localStorage.getItem(CART_KEY) || "[]"
+      localStorage.getItem(CARTKEY) || "[]"
     );
 
 
@@ -105,7 +105,7 @@ function saveCart(cart) {
   // JSON.stringify converts the cart array into text
   // because localStorage can only store strings.
 
-  localStorage.setItem(CART_KEY, JSON.stringify(cart));
+  localStorage.setItem(CARTKEY, JSON.stringify(cart));
 
 
   // After saving the cart, update the cart number
@@ -216,7 +216,7 @@ function renderHeader() {
 
         <a href="index.html">Home</a>
         <a href="shop.html">Shop</a>
-
+ </nav>
         <!-- Shopping cart and its item counter -->
         <a class="cart-icon" href="cart.html"
            aria-label="Shopping cart">
@@ -226,7 +226,7 @@ function renderHeader() {
 
         </a>
 
-      </nav>
+     
 
     </header>
   `;
@@ -1380,7 +1380,7 @@ const BUSINESS = {
   address: "123 Fashion Street, Lagos, Nigeria"
 };
 
-const CART_KEY = "phummycouturecart";
+const CARTKEY = "phummycouturecart";
 
 function naira(value) {
   return "₦" + Number(value).toLocaleString("en-NG");
@@ -1388,7 +1388,7 @@ function naira(value) {
 
 function readCart() {
   try {
-    const saved = JSON.parse(localStorage.getItem(CART_KEY) || "[]");
+    const saved = JSON.parse(localStorage.getItem(CARTKEY) || "[]");
     if (!Array.isArray(saved)) return [];
     return saved.filter(row =>
       Number.isInteger(row.id) && Number.isInteger(row.quantity) &&
@@ -1401,7 +1401,7 @@ function readCart() {
 }
 
 function saveCart(cart) {
-  localStorage.setItem(CART_KEY, JSON.stringify(cart));
+  localStorage.setItem(CARTKEY, JSON.stringify(cart));
   updateCartBadge();
 }
 

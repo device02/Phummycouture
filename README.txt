@@ -10,14 +10,14 @@ WHAT IS INCLUDED
 - checkout.html: WhatsApp order handoff
 - about.html: About page
 - contact.html: Contact form that opens WhatsApp
-- css/style.css: All visual styling and responsive layout
+- css/phummycouture.css: All visual styling and responsive layout
 - js/products.js: Product and category information
 - js/app.js: Cart, navigation, filters and WhatsApp functions
 - images/: Put the client's approved product/category photos here.
 
 HOW TO RUN
 1. Extract the ZIP file.
-2. Open the phummy_couture folder in Visual Studio Code.
+2. Open the phummycouture folder in Visual Studio Code.
 3. Install/use the Live Server extension.
 4. Right-click index.html and choose "Open with Live Server".
 5. Test the site on desktop and mobile sizes.
